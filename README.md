@@ -44,4 +44,11 @@ This repository contains my practical QA testing work, test cases, and applicati
 - Appium
 - TestNG
 - Notion
+## Test Case Documentation
 
+1. [Algohire Test Cases](./Algohire%20Testcase.xlsx)
+2. [Customer Manual Test Cases](./Customer_manual_testcases.xlsx)
+3. [Educase App Test Cases](./Educase_App_Test_Cases_.xlsx)
+4. [Hariko Test Cases](./Hariko_TestCases%20%281%29.xlsx)
+5. [Starwar App Testing](./Starwar%20app%20complete%20testing%20%281%29.xlsx)
+6. [Web App Site Testing](./web%20app%20site%20testing.xlsx)
